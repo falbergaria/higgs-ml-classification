@@ -82,6 +82,12 @@ The model and threshold corresponding to the best AMS are saved and used for fin
 
 The final model achieves an AMS score of approximately **3.0** on Kaggle.
 
+### ROC Curve
+![ROC Curve](plots/ROC_curve.png)
+
+### Feature Importance
+![Feature Importance](plots/feature_importance.png)
+
 ---
 
 ## Feature Importance
